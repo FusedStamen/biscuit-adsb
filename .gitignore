@@ -1,0 +1,10 @@
+# backups, captures and output - never commit (they show where you drove)
+*.biscuitbackup
+*.csv
+*.json
+*.json.gz
+inbox_json/
+wardrift_json/
+adsb_out/
+wardrift.key
+__pycache__/
